@@ -1,0 +1,69 @@
+{
+  "match_id": "2026-11-03_MUN-ROM",
+  "duration_s": 45,
+  "voice_speed": 1.1,
+  "music": { "src": "audio/nhac_nen.mp3", "volume_db": -20, "fade_out_s": 1 },
+  "subtitle_y": 0.77,
+  "scenes": [
+    {
+      "id": "1_hook", "template": "hook", "voiceover": "audio/canh_1.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "kinh_ngac", "x": 0.5, "y": 0.6, "w": 0.78, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "BỊ DẪN 0–2\nTHẮNG 3–2", "y": 0.27, "co": 120, "mau": "#FFFFFF" }
+      ]
+    },
+    {
+      "id": "2_boi_canh", "template": "boi_canh", "voiceover": "audio/canh_2.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.3, "y": 0.6, "w": 0.5 },
+        { "loai": "chu", "chu": "OLD TRAFFORD · CÚP C1\n54 NGÀY CHƯA THẮNG", "y": 0.3, "co": 90, "mau": "#FFFFFF" }
+      ]
+    },
+    {
+      "id": "3_roma_dan", "template": "ban_thang", "voiceover": "audio/canh_3.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "3a_soule", "tu": 0.0, "den": 0.4 },
+        { "loai": "sa_ban", "ten": "3b_malen_pen", "tu": 0.4, "den": 1.0 },
+        { "loai": "avatar", "id": "soule_18", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.1, "den": 0.4 },
+        { "loai": "avatar", "id": "malen_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.62, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "4_nguoc_dong", "template": "ban_thang", "voiceover": "audio/canh_4.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "4a_bruno_lan_1", "tu": 0.0, "den": 0.22 },
+        { "loai": "sa_ban", "ten": "4b_bruno_lan_2", "tu": 0.22, "den": 0.4 },
+        { "loai": "sa_ban", "ten": "4c_balerdi_pha_hut", "tu": 0.4, "den": 0.68 },
+        { "loai": "sa_ban", "ten": "4d_cunha_cot_gan", "tu": 0.68, "den": 1.0 },
+        { "loai": "avatar", "id": "fernandes_8", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.24, "den": 0.4 },
+        { "loai": "avatar", "id": "balerdi_00", "bieu_cam": "that_vong", "x": 0.5, "y": 0.64, "w": 0.46, "tu": 0.44, "den": 0.58 },
+        { "loai": "avatar", "id": "cunha_10", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.58, "den": 0.68 },
+        { "loai": "avatar", "id": "cunha_10", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.56, "anim": "zoom_in", "tu": 0.86, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "5_the_do", "template": "the_do", "voiceover": "audio/canh_5.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "cunha_10", "bieu_cam": "that_vong", "x": 0.5, "y": 0.6, "w": 0.48, "tu": 0.0, "den": 0.62 },
+        { "loai": "avatar", "id": "persona", "bieu_cam": "om_dau", "x": 0.5, "y": 0.6, "w": 0.75, "tu": 0.62, "den": 1.0 },
+        { "loai": "chu", "chu": "THẺ ĐỎ 90+1'", "y": 0.2, "co": 120, "mau": "#FF3B3B" }
+      ]
+    },
+    {
+      "id": "6_bai_hoc", "template": "bai_hoc_sa_ban", "voiceover": "audio/canh_6.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "6a_pha_ra_bien", "tu": 0.0, "den": 0.45 },
+        { "loai": "sa_ban", "ten": "6b_pha_giua", "tu": 0.45, "den": 1.0 },
+        { "loai": "chu", "chu": "BÀI HỌC SA BÀN", "y": 0.53, "co": 86, "mau": "#FFE600" },
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.62, "y": 0.7, "w": 0.36 }
+      ]
+    },
+    {
+      "id": "7_chot", "template": "chot", "voiceover": "audio/canh_7.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "cuoi_lon", "x": 0.5, "y": 0.6, "w": 0.6, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "THẮNG SAU 54 NGÀY", "y": 0.22, "co": 100, "mau": "#FFE600" }
+      ]
+    }
+  ]
+}

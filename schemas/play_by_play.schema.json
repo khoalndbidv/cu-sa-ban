@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "play_by_play",
+  "description": "Sự kiện chính của một trận, đã chuẩn hóa. Đầu vào cho bước biên kịch.",
+  "type": "object",
+  "required": ["match_id", "competition", "date", "home", "away", "score", "events", "stats", "sources"],
+  "properties": {
+    "match_id": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}_[A-Z]{3}-[A-Z]{3}$" },
+    "competition": { "type": "string" },
+    "round": { "type": "integer" },
+    "date": { "type": "string", "format": "date" },
+    "venue": { "type": "string" },
+    "home": { "$ref": "#/$defs/team" },
+    "away": { "$ref": "#/$defs/team" },
+    "score": {
+      "type": "object",
+      "required": ["home", "away"],
+      "properties": { "home": { "type": "integer" }, "away": { "type": "integer" } }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["minute", "type", "team"],
+        "properties": {
+          "minute": { "type": ["integer", "null"], "description": "null khi chưa rõ phút" },
+          "type": { "enum": ["goal", "own_goal", "penalty_goal", "penalty_miss", "big_chance", "woodwork", "red_card", "var_decision", "save"] },
+          "team": { "enum": ["home", "away"] },
+          "player_id": { "type": "string" },
+          "assist_player_id": { "type": "string" },
+          "body_part": { "enum": ["right_foot", "left_foot", "head", "other"] },
+          "build_up": {
+            "type": "array",
+            "description": "Chuỗi hành động dẫn tới sự kiện, mỗi phần tử ánh xạ tới một mẫu hoạt hình",
+            "items": {
+              "type": "object",
+              "required": ["action"],
+              "properties": {
+                "action": { "enum": ["chuyen_ngan", "tat_canh", "sut_chan", "danh_dau", "an_mung", "phat_bong_ngan", "doat_bong", "dem_bong"] },
+                "player_id": { "type": "string" },
+                "side": { "enum": ["left", "right", "center"] },
+                "note": { "type": "string" }
+              }
+            }
+          },
+          "description_vi": { "type": "string" },
+          "verified": { "type": "boolean", "description": "true khi đã khớp ≥ 2 nguồn" }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "possession": { "$ref": "#/$defs/pair" },
+        "shots": { "$ref": "#/$defs/pair" },
+        "shots_on_target": { "$ref": "#/$defs/pair" },
+        "xg": { "$ref": "#/$defs/pair" }
+      }
+    },
+    "facts": { "type": "array", "items": { "type": "string" }, "description": "Kỷ lục, mốc lịch sử — mỗi dòng phải có nguồn trong sources" },
+    "conflicts": { "type": "array", "items": { "type": "string" }, "description": "Số liệu mâu thuẫn giữa các nguồn" },
+    "sources": { "type": "array", "minItems": 2, "items": { "type": "string", "format": "uri" } }
+  },
+  "$defs": {
+    "team": {
+      "type": "object",
+      "required": ["code", "name"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "name": { "type": "string" },
+        "kit_primary": { "type": "string", "description": "Mã màu hex, không logo" },
+        "kit_secondary": { "type": "string" }
+      }
+    },
+    "pair": {
+      "type": "object",
+      "properties": { "home": { "type": "number" }, "away": { "type": "number" } }
+    }
+  }
+}

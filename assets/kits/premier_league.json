@@ -1,0 +1,7 @@
+{
+  "_note": "Chỉ lưu màu, không logo, không tên nhà tài trợ. Màu là MÔ PHỎNG để dễ phân biệt, không nhất thiết đúng bộ áo trận đó.",
+  "LIV": { "name": "Liverpool", "primary": "#C8102E", "secondary": "#FFFFFF" },
+  "ARS": { "name": "Arsenal", "primary": "#EF0107", "secondary": "#FFFFFF", "sleeves": "#FFFFFF" },
+  "MUN": { "name": "Manchester United", "primary": "#DA291C", "secondary": "#FFFFFF", "_mo_ta": "áo đỏ, quần trắng" },
+  "ROM": { "name": "AS Roma", "primary": "#FFFFFF", "secondary": "#8E1F2F", "_mo_ta": "áo trắng viền đỏ sẫm, quần đỏ sẫm (mô phỏng, phân biệt với MU)" }
+}

@@ -1,0 +1,87 @@
+{
+  "match_id": "2026-11-12_VIE-SIN",
+  "competition": "Gia Lai VTV Cup 2026 (giao hữu quốc tế U23)",
+  "round": 2,
+  "date": "2026-11-12",
+  "venue": "Sân Pleiku, Gia Lai",
+  "home": {
+    "code": "VIE",
+    "name": "U23 Việt Nam",
+    "kit_primary": "#D7141A",
+    "kit_secondary": "#FFE600"
+  },
+  "away": {
+    "code": "SIN",
+    "name": "U23 Singapore",
+    "kit_primary": "#F2F2F2",
+    "kit_secondary": "#141414"
+  },
+  "score": {
+    "home": 1,
+    "away": 0
+  },
+  "events": [
+    {
+      "minute": 11,
+      "type": "woodwork",
+      "team": "home",
+      "player_id": "williams_00",
+      "body_part": "left_foot",
+      "description_vi": "Williams Minh Hoàng sút chân trái dội xà ngang (phút 11 theo VietnamNet; Nhân Dân không nêu phút cụ thể)",
+      "verified": true
+    },
+    {
+      "minute": 61,
+      "type": "woodwork",
+      "team": "home",
+      "player_id": "dangkhoa_00",
+      "description_vi": "Ngô Đăng Khoa sút trúng cột dọc (phút 61 theo Nhân Dân; Znews không nêu phút)",
+      "verified": true
+    },
+    {
+      "minute": 70,
+      "type": "goal",
+      "team": "home",
+      "player_id": "baolong_00",
+      "body_part": "other",
+      "build_up": [
+        {
+          "action": "sut_chan",
+          "player_id": "vanthuan_00",
+          "note": "Văn Thuận sút trong vòng cấm"
+        },
+        {
+          "action": "sut_chan",
+          "note": "Thủ môn Yazid đẩy bóng ra (cứu thua)"
+        },
+        {
+          "action": "sut_chan",
+          "player_id": "baolong_00",
+          "note": "Bảo Long ĐÁNH GÓT vào lưới"
+        }
+      ],
+      "description_vi": "Bảo Long đánh gót ghi bàn duy nhất, 1–0",
+      "verified": true
+    },
+    {
+      "minute": 82,
+      "type": "var_decision",
+      "team": "home",
+      "description_vi": "Bàn thứ hai bị từ chối vì lỗi trước đó (82' Znews / 83' Nhân Dân, VietnamNet) → không dùng trong Shorts",
+      "verified": false
+    }
+  ],
+  "stats": {},
+  "sources": [
+    "https://vietnamnet.vn/ket-qua-bong-da-u23-viet-nam-vs-u23-singapore-chien-thang-vat-va-2574004.html",
+    "https://znews.vn/u23-viet-nam-thang-tiep-singapore-post1695924.html",
+    "https://nhandan.vn/u23-viet-nam-thang-tran-thu-hai-lien-tiep-post1002291.html",
+    "https://baoxaydung.vn/gia-lai-vtv-cup-2026-u23-viet-nam-thang-nhoc-nhan-singapore-192261112214703349.htm",
+    "https://hanoimoi.vn/u23-viet-nam-danh-bai-singapore-cham-mot-tay-vao-chuc-vo-dich-1765643.html"
+  ],
+  "standings_after": {
+    "VIE": 6,
+    "QAT": 4
+  },
+  "next": "U23 Việt Nam – U23 Qatar, 19h 14/11/2026, Pleiku; Việt Nam chỉ cần hòa là vô địch"
+}

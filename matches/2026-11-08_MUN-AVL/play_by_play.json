@@ -1,0 +1,46 @@
+{
+  "match_id": "2026-11-08_MUN-AVL",
+  "competition": "Premier League",
+  "round": 10,
+  "date": "2026-11-08",
+  "venue": "Old Trafford",
+  "home": { "code": "MUN", "name": "Manchester United", "kit_primary": "#DA291C", "kit_secondary": "#FFFFFF" },
+  "away": { "code": "AVL", "name": "Aston Villa", "kit_primary": "#670E36", "kit_secondary": "#95BFE5" },
+  "score": { "home": 4, "away": 4 },
+  "events": [
+    { "minute": 1, "type": "goal", "team": "away", "player_id": "alysson_00", "description_vi": "Alysson sút lọt qua chân/dưới người thủ môn Lammens sau chưa đầy 1 phút (59 giây theo NBC)", "verified": true },
+    { "minute": 4, "type": "goal", "team": "away", "player_id": "jackson_00", "description_vi": "Lammens để bóng bật ra, Nicolas Jackson đá bồi, 0–2", "verified": true },
+    { "minute": 16, "type": "penalty_goal", "team": "home", "player_id": "fernandes_8", "description_vi": "Kamara phạm lỗi với Cunha, Bruno Fernandes sút phạt đền, 1–2 (15' theo NBC, 16' theo ESPN/TNT)", "verified": true },
+    { "minute": 44, "type": "goal", "team": "home", "player_id": "tielemans_00", "description_vi": "Tielemans sút gỡ 2–2 vào lưới đội bóng cũ (VAR kiểm tra việt vị Mbeumo — chỉ NBC)", "verified": true },
+    { "minute": 48, "type": "penalty_goal", "team": "away", "player_id": "mcginn_00", "description_vi": "Dalot phạm lỗi (với Alysson theo NBC), McGinn sút phạt đền, 2–3", "verified": true },
+    { "minute": 53, "type": "goal", "team": "away", "player_id": "goretzka_00", "description_vi": "Goretzka dứt điểm cự ly gần sau lỗi phòng ngự của MU, 2–4 (Yoro đánh đầu dội xà nhà mình — chỉ NBC)", "verified": true },
+    { "minute": 92, "type": "goal", "team": "home", "player_id": "zirkzee_00", "description_vi": "Zirkzee (vào sân từ ghế dự bị) dứt điểm cự ly gần, 3–4", "verified": true },
+    {
+      "minute": 96, "type": "goal", "team": "home", "player_id": "dorgu_00",
+      "build_up": [
+        { "action": "tat_canh", "note": "Phạt góc của MU (người đá không nêu)" },
+        { "action": "danh_dau", "player_id": "dorgu_00", "note": "Thủ môn Suzuki ra bắt bóng hụt, Dorgu đánh đầu" }
+      ],
+      "description_vi": "Phút 90+6, Dorgu đánh đầu từ phạt góc sau khi Suzuki ra vồ hụt, 4–4", "verified": true
+    }
+  ],
+  "stats": {},
+  "facts": [
+    "MU bị dẫn 0–2 nhanh nhất lịch sử Ngoại hạng Anh của họ (3 phút 40 giây theo Opta) (NBC, TNT)",
+    "MU hai lần gỡ hòa từ thế bị dẫn 2 bàn: 0–2 và 2–4 (ESPN, TNT)",
+    "Sau trận: MU thứ 18, 8 điểm sau 10 trận (ESPN, NBC)",
+    "MU 8 trận Ngoại hạng Anh liên tiếp chưa thắng (NBC, TNT)",
+    "Không có thẻ đỏ (NBC, ESPN, TNT)"
+  ],
+  "conflicts": [
+    "Phút bàn phạt đền của Bruno: 15' (NBC) hay 16' (ESPN, TNT) → dùng 16'",
+    "Yoro đánh đầu dội xà nhà dẫn tới bàn Goretzka: chỉ NBC → không nêu tên Yoro",
+    "Chuỗi 8 trận chưa thắng 'bằng kỷ lục tệ nhất': chỉ NBC → không dùng",
+    "ESPN có bài riêng hỏi bàn gỡ 4–4 có hợp lệ không: chưa đọc được nội dung → không nhắc [CẦN KIỂM TRA nếu muốn dùng]"
+  ],
+  "sources": [
+    "https://www.nbcsports.com/soccer/live/manchester-united-vs-aston-villa-live-updates-score-goals-highlights-stats-2026-november-8",
+    "https://www.espn.com/soccer/report/_/gameId/401879240",
+    "https://www.tntsports.co.uk/football/premier-league/2026-2027/live-manchester-united-aston-villa_mtc21883069/live-commentary.shtml"
+  ]
+}

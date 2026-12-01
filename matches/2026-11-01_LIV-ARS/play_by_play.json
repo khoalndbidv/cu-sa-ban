@@ -1,0 +1,60 @@
+{
+  "match_id": "2026-11-01_LIV-ARS",
+  "competition": "Premier League",
+  "round": 9,
+  "date": "2026-11-01",
+  "venue": "Anfield",
+  "home": { "code": "LIV", "name": "Liverpool", "kit_primary": "#C8102E" },
+  "away": { "code": "ARS", "name": "Arsenal", "kit_primary": "#EF0107", "kit_secondary": "#FFFFFF" },
+  "score": { "home": 0, "away": 1 },
+  "events": [
+    {
+      "minute": 16,
+      "type": "goal",
+      "team": "away",
+      "player_id": "havertz_29",
+      "assist_player_id": "rice_41",
+      "body_part": "other",
+      "build_up": [
+        { "action": "phat_bong_ngan", "note": "Liverpool phát bóng ngắn từ cầu môn (nguồn không nêu tên người chuyền hỏng — KHÔNG gán cho Alisson)" },
+        { "action": "doat_bong", "note": "Arsenal đoạt bóng" },
+        { "action": "tat_canh", "player_id": "rice_41", "side": "right", "note": "Băng lên chồng biên ngoài Madueke, căng ngang sát đất" },
+        { "action": "dem_bong", "player_id": "havertz_29", "note": "Đứng tự do ở cột xa" },
+        { "action": "an_mung", "player_id": "havertz_29" }
+      ],
+      "description_vi": "Arsenal đoạt bóng khi Liverpool phát bóng ngắn, Rice tạt sát đất từ cánh phải, Havertz đệm bóng cột xa.",
+      "verified": true
+    },
+    { "minute": 39, "type": "woodwork", "team": "home", "player_id": "wirtz_7", "description_vi": "Wirtz sút phạt góc hẹp dội xà", "verified": true },
+    { "minute": null, "type": "big_chance", "team": "home", "player_id": "macallister_10", "body_part": "head", "description_vi": "Mac Allister không người kèm, đánh đầu vọt xà ở cự ly gần (8 yard ≈ 7 m) (chưa rõ phút)", "verified": true },
+    { "minute": null, "type": "var_decision", "team": "home", "description_vi": "Timber kéo áo Isak trong vòng cấm, không có penalty; Liverpool nhiều lần xin penalty trong hiệp một đều không được", "verified": true }
+  ],
+  "stats": {
+    "possession": { "home": 57, "away": 43 },
+    "shots": { "home": 17 },
+    "shots_on_target": { "home": 0, "away": 3 },
+    "xg": { "home": 1.15, "away": 0.96 }
+  },
+  "facts": [
+    "Trận thắng đầu tiên của Arsenal tại Anfield ở Ngoại hạng Anh kể từ 2012",
+    "Bàn thứ 46 của Havertz, vượt Gündogan (45) thành cầu thủ Đức ghi nhiều bàn nhất Ngoại hạng Anh",
+    "Lần đầu Liverpool không có cú sút trúng đích nào trong trận sân nhà Ngoại hạng Anh kể từ khi có thống kê (Opta, từ 2003–04)",
+    "Arsenal dẫn đầu bảng (24 điểm), hơn Man City 3 điểm, hơn Liverpool 9 điểm"
+  ],
+  "conflicts": [
+    "Kiểm soát bóng 57%: chỉ 1 nguồn, Sky/ABC/Opta Analyst/LFC không ghi — KHÔNG dùng trong kịch bản [CẦN KIỂM TRA]",
+    "Số lần xin penalty: Sports Mole ghi 4, các nguồn khác chỉ ghi 'nhiều lần' — dùng 'nhiều lần'",
+    "Sút trúng đích Liverpool: Sportradar 2, Opta/ESPN 0 — dùng 0",
+    "Số áo cầu thủ trong player_id là tạm, cần kiểm tra lại"
+  ],
+  "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liverpool",
+    "https://www.liverpoolfc.com/news/match-report-liverpool-arsenal-premier-league-november-2026",
+    "https://theanalyst.com/articles/liverpool-vs-arsenal-stats-premier-league-opta-11-2026",
+    "https://www.nbcsports.com/soccer/live/liverpool-vs-arsenal-live-updates-score-goals-highlights-stats-2026-november-1",
+    "https://www.sportsmole.co.uk/football/liverpool/result/arsenal-exorcise-anfield-demons-as-gunners-go-top-of-premier-league_608191.html",
+    "https://www.skysports.com/football/news/13606658/liverpool-0-1-arsenal-kai-havertz-seals-gunners-first-victory-at-anfield-for-14-years-to-move-top-of-premier-league",
+    "https://www.abc.net.au/news/2026-11-02/football-arsenal-ends-anfield-drought-liverpool-var-drama/107334968",
+    "https://www.click2houston.com/sports/2026/11/01/arsenal-beats-liverpool-1-0-to-end-anfield-torment-and-go-top-of-the-premier-league/"
+  ]
+}

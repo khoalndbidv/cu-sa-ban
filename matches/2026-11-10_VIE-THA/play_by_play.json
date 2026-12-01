@@ -1,0 +1,59 @@
+{
+  "match_id": "2026-11-10_VIE-THA",
+  "competition": "Gia Lai VTV Cup 2026 (giao hữu quốc tế U23)",
+  "round": 1,
+  "date": "2026-11-10",
+  "venue": "Sân Pleiku, Gia Lai",
+  "home": { "code": "VIE", "name": "U23 Việt Nam", "kit_primary": "#D7141A", "kit_secondary": "#FFE600" },
+  "away": { "code": "THA", "name": "U23 Thái Lan", "kit_primary": "#1E50C8", "kit_secondary": "#FFFFFF" },
+  "score": { "home": 3, "away": 0 },
+  "events": [
+    {
+      "minute": 17, "type": "goal", "team": "home", "player_id": "minhtam_00", "body_part": "head",
+      "build_up": [
+        { "action": "tat_canh", "side": "left", "note": "Tạt từ cánh trái (Dân Trí). Người tạt: Quang Duyệt theo 24h — chỉ 1 nguồn, không nêu tên" },
+        { "action": "danh_dau", "player_id": "minhtam_00", "note": "Đánh đầu cự ly khoảng 6m, bóng vào góc cao" }
+      ],
+      "description_vi": "Nguyễn Minh Tâm đánh đầu mở tỷ số từ quả tạt, 1–0 (18' theo Kênh14)", "verified": true
+    },
+    {
+      "minute": 45, "type": "goal", "team": "home", "player_id": "minhtam_00", "body_part": "head",
+      "build_up": [
+        { "action": "tat_canh", "side": "right", "player_id": "hoangminh_00", "note": "Cao Hoàng Minh tạt/chuyền từ cánh phải" },
+        { "action": "danh_dau", "player_id": "minhtam_00", "note": "Đánh đầu, bóng chạm cột dọc rồi vào lưới" }
+      ],
+      "description_vi": "Minh Tâm đánh đầu lập cú đúp sau đường tạt của Cao Hoàng Minh, bóng chạm cột vào lưới, 2–0", "verified": true
+    },
+    {
+      "minute": 85, "type": "penalty_goal", "team": "home", "player_id": "williams_00",
+      "description_vi": "Gia Bảo (dự bị) đột phá, bị thủ môn Sirassawut phạm lỗi; Williams Minh Hoàng (dự bị) sút phạt đền, thủ môn chạm bóng nhưng không cản được, 3–0. Phút: 85 (VnExpress, Dân Trí) / 86–87 (24h, Kênh14)", "verified": true
+    },
+    { "minute": 50, "type": "save", "team": "away", "description_vi": "Quang Duyệt sút xa, thủ môn Sirassawut cứu thua", "verified": true },
+    { "minute": 61, "type": "save", "team": "home", "description_vi": "Thủ môn Cao Văn Bình cản cú sút phạt của Siradanai", "verified": true }
+  ],
+  "stats": {},
+  "facts": [
+    "Trận mở màn Gia Lai VTV Cup 2026, sân Pleiku, 19h 10/11/2026 (VnExpress, Thanh Niên, Dân Trí)",
+    "HLV: Đinh Hồng Vinh (VN), Thawatchai Damrong-Ongtrakul (Thái Lan) (VnExpress, Thanh Niên)",
+    "Cả 2 bàn của Minh Tâm đều là đánh đầu (VnExpress, Dân Trí, 24h, Tiền Phong)",
+    "Tháng 3/2026, U23 Việt Nam thua U23 Thái Lan 0–1 tại CFA Team China (Kênh14, VietnamNet, vietnam.vn)",
+    "Trận tiếp: U23 Việt Nam gặp U23 Singapore 19h 12/11, rồi Qatar 14/11 (VnExpress, Dân Trí)",
+    "Thái Lan lùi sâu sau khi thủng lưới; Việt Nam đánh mạnh hai biên (Tiền Phong — phân tích, 1 nguồn)"
+  ],
+  "conflicts": [
+    "Kiểm soát bóng: VN 37% (VnExpress) hay hơn 60% (Tiền Phong) → không dùng",
+    "Sút 20 (13 trúng đích) – 6 (2): chỉ đọc được VnExpress; Thể Thao 247 chặn truy cập → không dùng [CẦN KIỂM TRA]",
+    "Phút phạt đền: 85' (VnExpress, Dân Trí, Tiền Phong) / lỗi 85'–86', sút 87' (24h, Kênh14) → dùng 'phút 85' cho pha phạm lỗi",
+    "Bàn 1: 17' (VnExpress, Dân Trí, 24h) / 18' (Kênh14) → dùng 17'",
+    "Người tạt bàn 1: Quang Duyệt — chỉ 24h → không nêu tên",
+    "Màu áo Thái Lan trận này: không nguồn nào ghi → màu xanh là mô phỏng"
+  ],
+  "sources": [
+    "https://vnexpress.net/truc-tiep-u23-viet-nam-vs-thai-lan-5143084-tong-thuat.html",
+    "https://dantri.com.vn/the-thao/u23-viet-nam-thang-thuyet-phuc-3-0-truoc-u23-thai-lan-20261110182236100.htm",
+    "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-u23-viet-nam-u23-thai-lan-quyet-tim-chien-thang-dau-tay-c48a1809874.html",
+    "https://thanhnien.vn/truc-tiep-u23-viet-nam-vs-u23-thai-lan-hap-dan-dai-chien-tren-san-pleiku-185261110103506648.htm",
+    "https://tienphong.vn/dieu-gi-giup-u23-viet-nam-thang-de-u23-thai-lan-post1893257.tpo",
+    "https://kenh14.vn/tuyen-viet-nam-thang-dam-thai-lan-man-phuc-han-ngot-ngao-tai-gia-lai-21526111022022084.chn"
+  ]
+}

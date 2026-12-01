@@ -1,0 +1,110 @@
+{
+  "match_id": "2026-11-14_VIE-QAT",
+  "competition": "Gia Lai VTV Cup 2026 (giao hữu quốc tế U23)",
+  "round": 3,
+  "date": "2026-11-14",
+  "venue": "Sân Pleiku, Gia Lai",
+  "home": {
+    "code": "VIE",
+    "name": "U23 Việt Nam",
+    "kit_primary": "#D7141A",
+    "kit_secondary": "#FFE600"
+  },
+  "away": {
+    "code": "QAT",
+    "name": "U23 Qatar",
+    "kit_primary": "#F2F2F2",
+    "kit_secondary": "#7A1F3D"
+  },
+  "score": {
+    "home": 1,
+    "away": 1
+  },
+  "events": [
+    {
+      "minute": 19,
+      "type": "var_decision",
+      "team": "home",
+      "player_id": "dangkhoa_00",
+      "description_vi": "Ngô Đăng Khoa ngã trong vòng cấm Qatar, trọng tài không thổi phạt đền (Nhân Dân, Thể thao & Văn hóa)",
+      "verified": true
+    },
+    {
+      "minute": 20,
+      "type": "goal",
+      "team": "away",
+      "player_id": "alrawi_qat",
+      "body_part": "other",
+      "build_up": [
+        {
+          "action": "dem_bong",
+          "side": "right",
+          "player_id": "alrawi_qat",
+          "note": "Al Rawi thoát xuống từ cánh phải (phản công)"
+        },
+        {
+          "action": "sut_chan",
+          "player_id": "alrawi_qat",
+          "note": "Sút chéo góc, bóng dội cột dọc, chạm người cầu thủ Qatar rồi vào lưới"
+        }
+      ],
+      "description_vi": "Qatar mở tỷ số 0–1. Al Rawi sút (mọi nguồn khớp); người được ghi bàn chưa thống nhất (Al Rawi / Faragalla / Husham) → video chỉ nói 'Al Rawi sút'",
+      "verified": true
+    },
+    {
+      "minute": 48,
+      "type": "goal",
+      "team": "home",
+      "player_id": "minhtam_00",
+      "body_part": "other",
+      "build_up": [
+        {
+          "action": "tat_canh",
+          "side": "right",
+          "player_id": "williams_00",
+          "note": "Williams Minh Hoàng (vào sân giờ nghỉ) đưa bóng vào vòng cấm"
+        },
+        {
+          "action": "sut_chan",
+          "note": "Hậu vệ Qatar phá bóng không dứt khoát, bóng bật ra"
+        },
+        {
+          "action": "sut_chan",
+          "player_id": "minhtam_00",
+          "note": "Minh Tâm băng vào dứt điểm trong vòng cấm"
+        }
+      ],
+      "description_vi": "Minh Tâm gỡ hòa 1–1 đầu hiệp 2 (47' Nhân Dân / 48' Thanh Niên, Hà Nội Mới, Bongda) → video nói 'đầu hiệp hai'",
+      "verified": true
+    },
+    {
+      "minute": 75,
+      "type": "big_chance",
+      "team": "home",
+      "player_id": "williams_00",
+      "description_vi": "Williams Minh Hoàng rời sân bằng cáng (Nhân Dân, Thể thao & Văn hóa); Quốc Toản vào thay phút 78",
+      "verified": true
+    },
+    {
+      "minute": 77,
+      "type": "save",
+      "team": "home",
+      "player_id": "caovanbinh_00",
+      "description_vi": "Thủ môn Cao Văn Bình cứu thua cú sút xa của Al Rawi (76'/77')",
+      "verified": true
+    }
+  ],
+  "stats": {},
+  "sources": [
+    "https://thanhnien.vn/u23-viet-nam-dang-quang-giai-u23-gia-lai-vtv-cup-2026-185261114222942765.htm",
+    "https://nhandan.vn/u23-viet-nam-bat-bai-tren-hanh-trinh-vo-dich-gia-lai-vtv-cup-2026-post1002714.html",
+    "https://thethaovanhoa.vn/chan-sut-cua-hagl-ruc-sang-giup-u23-viet-nam-hoa-u23-qatar-va-vo-dich-gia-lai-vtv-cup-2026-20261113145637615.htm",
+    "https://hanoimoi.vn/gia-lai-vtv-cup-2026-u23-viet-nam-len-ngoi-vo-dich-sau-tran-hoa-qatar-1765969.html",
+    "https://bongda.com.vn/u23-viet-nam-1-1-u23-qatar-u23-viet-nam-vo-dich-d854968.html"
+  ],
+  "standings_after": {
+    "VIE": 7,
+    "QAT": 5
+  },
+  "next": "Hết giải — U23 Việt Nam vô địch Gia Lai VTV Cup 2026, bất bại (3–0 Thái Lan, 1–0 Singapore, 1–1 Qatar)"
+}

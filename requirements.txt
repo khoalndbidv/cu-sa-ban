@@ -1,0 +1,7 @@
+requests>=2.31
+python-dotenv>=1.0
+jsonschema>=4.21
+pillow>=10.0
+mutagen>=1.47
+google-genai>=1.0
+imageio-ffmpeg>=0.5

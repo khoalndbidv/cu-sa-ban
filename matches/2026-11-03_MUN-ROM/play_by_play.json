@@ -1,0 +1,43 @@
+{
+  "match_id": "2026-11-03_MUN-ROM",
+  "competition": "UEFA Champions League",
+  "round": 4,
+  "date": "2026-11-03",
+  "venue": "Old Trafford",
+  "home": { "code": "MUN", "name": "Manchester United", "kit_primary": "#DA291C", "kit_secondary": "#FFFFFF" },
+  "away": { "code": "ROM", "name": "AS Roma", "kit_primary": "#FFFFFF", "kit_secondary": "#8E1F2F" },
+  "score": { "home": 3, "away": 2 },
+  "events": [
+    { "minute": 11, "type": "goal", "team": "away", "player_id": "soule_18", "description_vi": "Soulé mở tỷ số", "verified": true },
+    { "minute": 18, "type": "penalty_goal", "team": "away", "player_id": "malen_00", "description_vi": "Malen thực hiện phạt đền (phút 17 hay 18 tùy nguồn; lỗi chạm tay của Heaven chỉ 1 nguồn)", "verified": true },
+    { "minute": 58, "type": "penalty_goal", "team": "home", "player_id": "fernandes_8", "description_vi": "Bruno Fernandes sút phạt đền, phải đá lại (lần đầu bị cản, Roma vào vòng cấm sớm), lần hai thành công", "verified": true },
+    {
+      "minute": 83, "type": "goal", "team": "home", "player_id": "cunha_10",
+      "build_up": [
+        { "action": "chuyen_ngan", "player_id": "balerdi_00", "note": "Balerdi phá bóng hỏng" },
+        { "action": "sut_chan", "player_id": "cunha_10", "note": "Cunha đón bóng ở mép vòng 5m50" }
+      ],
+      "description_vi": "Balerdi phá bóng hỏng, Cunha gỡ hòa 2–2", "verified": true
+    },
+    { "minute": 86, "type": "goal", "team": "home", "player_id": "cunha_10", "description_vi": "Cunha dứt điểm cột gần, 3–2 (Lacey kiến tạo — chỉ Sky ghi)", "verified": true },
+    { "minute": 91, "type": "red_card", "team": "home", "player_id": "cunha_10", "description_vi": "Cunha bị đuổi vì pha phạm lỗi không cần thiết đầu giờ bù", "verified": true }
+  ],
+  "stats": {},
+  "facts": [
+    "Trận thắng đầu tiên của MU sau 54 ngày ở mọi đấu trường (Sky Sports, NBC Sports)",
+    "Roma dẫn 2–0 hết hiệp một (Sky Sports, NBC Sports)",
+    "MU ghi 3 bàn trong 28 phút, từ phút 58 đến 86 (tính từ phút ghi bàn)"
+  ],
+  "conflicts": [
+    "Phút bàn phạt đền của Malen: 17' (Sky) hay 18' (NBC) — kịch bản nói 'chưa đầy 20 phút'",
+    "Số trận không thắng trước trận: 9 (NBC, tiêu đề Sky) hay 10 (thân bài Sky) — kịch bản dùng '54 ngày'",
+    "Thẻ vàng đầu của Cunha vì cởi áo ăn mừng: chỉ NBC — KHÔNG dùng",
+    "Số áo Soulé (18), Malen, Balerdi là tạm [CẦN KIỂM TRA]; Cunha số 10 đã xác nhận (manutd.com)"
+  ],
+  "sources": [
+    "https://www.skysports.com/football/manchester-united-vs-roma/6271733792963971232",
+    "https://www.nbcsports.com/soccer/live/manchester-united-vs-roma-team-live-updates-score-goals-highlights-stats-2026-november-3",
+    "https://www.manutd.com/en/news/match-report-manchester-united-3-roma-2-3-nov",
+    "https://www.goal.com/en/lists/unbelievable-roma-they-go-2-0-up-but-lose-3-2-to-manchester-united-cunha-s-brace-proves-decisive/blt8ae4230f505f638b"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "_ghi_chu": "Mô tả ngoại hình dùng trong prompt vẽ avatar. KHÔNG ghi tên thật vào prompt. 'ao' = màu áo (chỉ màu, không logo/số/chữ). Mô tả ngoại hình là ước lượng — chủ dự án xem ảnh, sai thì sửa mô tả rồi chạy lại với --ve-lai.",
+ "_ao_doi": {
+  "MUN": "áo đỏ trơn (cả tay áo cũng đỏ, chỉ viền cổ và viền tay áo trắng mảnh), quần trắng, tất đỏ",
+  "AVL": "áo màu đỏ rượu vang, tay áo xanh da trời, quần trắng",
+  "AVL_GK": "áo thủ môn màu XANH LÁ trơn, quần xanh lá, đeo găng thủ môn",
+  "ARS": "áo đỏ, tay áo trắng, quần trắng, tất trắng",
+  "NFO": "áo đỏ tươi trơn (cả tay áo đỏ), quần trắng, tất đỏ",
+  "MCI": "áo xanh da trời nhạt trơn, quần trắng, tất xanh da trời",
+  "VIE": "áo đỏ trơn, viền cổ vàng mảnh, quần đỏ, tất đỏ",
+  "THA": "áo xanh dương trơn, quần xanh dương, tất xanh dương",
+  "THA_GK": "áo thủ môn màu XANH LÁ trơn, quần xanh lá, đeo găng thủ môn",
+  "HLV": "áo khoác thể thao trơn màu xanh than (không logo, không chữ), quần dài thể thao tối màu, giày thể thao",
+  "VIE_GK": "áo thủ môn màu VÀNG trơn, quần đen, đeo găng thủ môn",
+  "LIV": "áo đỏ trơn (cả tay áo đỏ), quần đỏ, tất đỏ"
+ },
+ "alysson_00": {
+  "ten": "Alysson",
+  "doi": "AVL",
+  "mo_ta": "cầu thủ chạy cánh trẻ người Brazil, dáng gầy nhanh nhẹn, da nâu, tóc đen xoăn ngắn"
+ },
+ "jackson_00": {
+  "ten": "Nicolas Jackson",
+  "doi": "AVL",
+  "mo_ta": "tiền đạo cao gầy, chân dài, da nâu sẫm, tóc đen cắt ngắn"
+ },
+ "tielemans_00": {
+  "ten": "Tielemans",
+  "doi": "MUN",
+  "mo_ta": "tiền vệ dáng chắc, da trắng, tóc nâu ngắn, râu quai nón tỉa gọn"
+ },
+ "mcginn_00": {
+  "ten": "McGinn",
+  "doi": "AVL",
+  "mo_ta": "tiền vệ thấp đậm, vạm vỡ, da trắng, tóc nâu ngắn, râu quai nón rậm"
+ },
+ "goretzka_00": {
+  "ten": "Goretzka",
+  "doi": "AVL",
+  "mo_ta": "tiền vệ cao to rất vạm vỡ, cơ bắp, da trắng, tóc nâu sẫm vuốt gọn, râu lún phún"
+ },
+ "zirkzee_00": {
+  "ten": "Zirkzee",
+  "doi": "MUN",
+  "mo_ta": "tiền đạo rất cao, da nâu, tóc đen xoăn ngắn, râu lún phún"
+ },
+ "dorgu_00": {
+  "ten": "Dorgu",
+  "doi": "MUN",
+  "mo_ta": "hậu vệ cánh trẻ, dáng khỏe, da nâu sẫm, tóc đen cắt sát"
+ },
+ "suzuki_00": {
+  "ten": "Suzuki",
+  "doi": "AVL_GK",
+  "mo_ta": "thủ môn rất cao, da nâu sẫm, tóc đen ngắn"
+ },
+ "odegaard_8": {
+  "ten": "Ødegaard",
+  "doi": "ARS",
+  "mo_ta": "tiền vệ dáng gầy, da trắng, tóc nâu nhạt chải gọn, mặt điềm tĩnh"
+ },
+ "delap_00": {
+  "ten": "Liam Delap",
+  "doi": "NFO",
+  "mo_ta": "tiền đạo trẻ cao to, vạm vỡ, da trắng, tóc nâu sẫm cắt ngắn"
+ },
+ "jair_00": {
+  "ten": "Jair Cunha",
+  "doi": "NFO",
+  "mo_ta": "trung vệ trẻ người Brazil, rất cao, da nâu sẫm, tóc đen cắt ngắn"
+ },
+ "cherki_00": {
+  "ten": "Cherki",
+  "doi": "MCI",
+  "mo_ta": "tiền vệ tấn công trẻ, dáng gầy, da nâu sáng, tóc đen xoăn ngắn"
+ },
+ "gvardiol_00": {
+  "ten": "Gvardiol",
+  "doi": "MCI",
+  "mo_ta": "trung vệ cao to, da trắng, tóc nâu sẫm cắt ngắn hai bên, hình xăm ở cánh tay"
+ },
+ "minhtam_00": {
+  "ten": "Nguyễn Minh Tâm",
+  "doi": "VIE",
+  "mo_ta": "tiền đạo trẻ người Việt Nam khoảng 21 tuổi, dáng cao khỏe, da ngăm, tóc đen cắt ngắn"
+ },
+ "williams_00": {
+  "ten": "Williams Minh Hoàng",
+  "doi": "VIE",
+  "mo_ta": "cầu thủ trẻ khoảng 20 tuổi, dáng cân đối, tóc đen ngắn"
+ },
+ "sirassawut_00": {
+  "ten": "Sirassawut",
+  "doi": "THA_GK",
+  "mo_ta": "thủ môn trẻ người Thái Lan, dáng cao, da ngăm, tóc đen ngắn"
+ },
+ "park_hlv": {
+  "ten": "Park Hang-seo",
+  "doi": "HLV",
+  "mo_ta": "người đàn ông Hàn Quốc khoảng 65 tuổi, dáng thấp đậm. ĐẶC ĐIỂM BẮT BUỘC phóng đại rõ: TRÁN RẤT CAO VÀ RỘNG, đường chân tóc lùi sâu ra sau, tóc thưa ngắn màu đen điểm bạc chải ngược ra sau (KHÔNG có tóc mái che trán); MẮT HÍ một mí nhỏ hẹp như đường chỉ; ĐEO KÍNH gọng kim loại mảnh hình chữ nhật; gò má cao, miệng mím quyết tâm"
+ },
+ "kimsangsik_hlv": {
+  "ten": "Kim Sang-sik",
+  "doi": "HLV",
+  "mo_ta": "người đàn ông Hàn Quốc khoảng 50 tuổi, dáng cao gầy, tóc đen cắt ngắn gọn, gương mặt điềm tĩnh"
+ },
+ "vanlam_23": {
+  "ten": "Đặng Văn Lâm",
+  "doi": "VIE_GK",
+  "mo_ta": "thủ môn biếm họa ĐẦU TO THÂN NHỎ (chibi), người cao, da trắng hồng, tóc đen cắt ngắn, gương mặt hiền, hai tay đeo găng to"
+ },
+ "ngochai_3": {
+  "ten": "Quế Ngọc Hải",
+  "doi": "VIE",
+  "mo_ta": "trung vệ người Việt Nam dáng chắc khỏe, da ngăm, tóc đen cắt ngắn gọn, đeo băng đội trưởng màu vàng ở tay trái"
+ },
+ "vanhau_5": {
+  "ten": "Đoàn Văn Hậu",
+  "doi": "VIE",
+  "mo_ta": "hậu vệ người Việt Nam rất cao, chân dài, dáng gầy, da sáng, tóc đen ngắn, gương mặt trẻ"
+ },
+ "quanghai_19": {
+  "ten": "Nguyễn Quang Hải",
+  "doi": "VIE",
+  "mo_ta": "tiền vệ người Việt Nam biếm họa ĐẦU TO THÂN NHỎ, dáng thấp nhỏ nhắn, da màu be vàng tự nhiên của người Việt (KHÔNG tối), tóc đen cắt ngắn vuốt nhẹ, mắt sáng lanh lợi"
+ },
+ "anhduc_11": {
+  "ten": "Nguyễn Anh Đức",
+  "doi": "VIE",
+  "mo_ta": "tiền đạo người Việt Nam dáng gầy cao vừa, da ngăm, tóc đen ngắn, gương mặt từng trải"
+ },
+ "tantai_00": {
+  "ten": "Hồ Tấn Tài",
+  "doi": "VIE",
+  "mo_ta": "hậu vệ cánh người Việt Nam dáng thon săn chắc, da ngăm, tóc đen cắt ngắn"
+ },
+ "baolong_00": {
+  "ten": "Bảo Long",
+  "doi": "VIE",
+  "mo_ta": "tiền đạo trẻ người Việt Nam khoảng 20 tuổi, dáng thon nhanh nhẹn, da ngăm vừa, tóc đen cắt ngắn hai bên mái hơi dài vuốt lên, mặt trẻ, lông mày rậm",
+  "_chua_xac_minh": "mô tả ước lượng — chủ dự án chưa cho đặc điểm (13/11/2026); duyệt ảnh binh_thuong trước khi vẽ tư thế"
+ },
+ "wirtz_7": {
+  "ten": "Florian Wirtz",
+  "doi": "LIV",
+  "mo_ta": "tiền vệ trẻ người Đức khoảng 23 tuổi, dáng mảnh, gương mặt trẻ như học sinh, má hơi bầu, tóc nâu bồng bềnh hơi dài vuốt lệch sang một bên. ĐẶC ĐIỂM BẮT BUỘC phóng đại rõ: mặt trẻ con, tóc nâu bồng"
+ }
+}

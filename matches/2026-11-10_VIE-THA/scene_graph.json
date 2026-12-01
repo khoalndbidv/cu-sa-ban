@@ -1,0 +1,212 @@
+{
+  "match_id": "2026-11-10_VIE-THA",
+  "duration_s": 42,
+  "voice_speed": 1.1,
+  "music": {
+    "src": "audio/nhac_nen.mp3",
+    "volume_db": -20,
+    "fade_out_s": 1
+  },
+  "subtitle_y": 0.7,
+  "scenes": [
+    {
+      "id": "1_hook",
+      "template": "hook",
+      "voiceover": "audio/canh_1.mp3",
+      "layers": [
+        {
+          "loai": "avatar",
+          "id": "persona",
+          "bieu_cam": "kinh_ngac",
+          "x": 0.5,
+          "y": 0.6,
+          "w": 0.78,
+          "anim": "zoom_in"
+        },
+        {
+          "loai": "chu",
+          "chu": "3 – 0\nTHÁI LAN",
+          "y": 0.24,
+          "co": 130,
+          "mau": "#FFE600"
+        }
+      ]
+    },
+    {
+      "id": "2_boi_canh",
+      "template": "boi_canh",
+      "voiceover": "audio/canh_2.mp3",
+      "layers": [
+        {
+          "loai": "avatar",
+          "id": "persona",
+          "bieu_cam": "binh_thuong",
+          "x": 0.32,
+          "y": 0.6,
+          "w": 0.5
+        },
+        {
+          "loai": "chu",
+          "chu": "PLEIKU · VTV CUP\nTRẬN MỞ MÀN",
+          "y": 0.27,
+          "co": 84,
+          "mau": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "3_ban_1",
+      "template": "ban_thang",
+      "voiceover": "audio/canh_3.mp3",
+      "layers": [
+        {
+          "loai": "sa_ban",
+          "ten": "3a_minhtam_1",
+          "tu": 0.0,
+          "den": 1.0
+        },
+        {
+          "loai": "avatar",
+          "id": "minhtam_00",
+          "bieu_cam": "an_mung",
+          "x": 0.5,
+          "y": 0.64,
+          "w": 0.5,
+          "anim": "zoom_in",
+          "tu": 0.7,
+          "den": 1.0
+        }
+      ]
+    },
+    {
+      "id": "4_ban_2",
+      "template": "ban_thang",
+      "voiceover": "audio/canh_4.mp3",
+      "layers": [
+        {
+          "loai": "sa_ban",
+          "ten": "4a_minhtam_2",
+          "tu": 0.0,
+          "den": 1.0
+        },
+        {
+          "loai": "avatar",
+          "id": "minhtam_00",
+          "bieu_cam": "an_mung",
+          "x": 0.5,
+          "y": 0.64,
+          "w": 0.56,
+          "anim": "zoom_in",
+          "tu": 0.72,
+          "den": 1.0
+        },
+        {
+          "loai": "chu",
+          "chu": "CÚ ĐÚP\nĐÁNH ĐẦU",
+          "y": 0.52,
+          "co": 96,
+          "mau": "#FFE600",
+          "tu": 0.72,
+          "den": 1.0
+        }
+      ]
+    },
+    {
+      "id": "5_ban_3",
+      "template": "ban_thang",
+      "voiceover": "audio/canh_5.mp3",
+      "layers": [
+        {
+          "loai": "sa_ban",
+          "ten": "5a_gia_bao",
+          "tu": 0.0,
+          "den": 0.42
+        },
+        {
+          "loai": "sa_ban",
+          "ten": "5b_williams_pen",
+          "tu": 0.42,
+          "den": 1.0
+        },
+        {
+          "loai": "avatar",
+          "id": "sirassawut_00",
+          "bieu_cam": "that_vong",
+          "x": 0.5,
+          "y": 0.64,
+          "w": 0.42,
+          "tu": 0.22,
+          "den": 0.42
+        },
+        {
+          "loai": "avatar",
+          "id": "williams_00",
+          "bieu_cam": "an_mung",
+          "x": 0.5,
+          "y": 0.64,
+          "w": 0.5,
+          "anim": "zoom_in",
+          "tu": 0.74,
+          "den": 1.0
+        }
+      ]
+    },
+    {
+      "id": "6_bai_hoc",
+      "template": "bai_hoc_sa_ban",
+      "voiceover": "audio/canh_6.mp3",
+      "layers": [
+        {
+          "loai": "sa_ban",
+          "ten": "6a_trung_lo",
+          "tu": 0.0,
+          "den": 0.45
+        },
+        {
+          "loai": "sa_ban",
+          "ten": "6b_ra_bien",
+          "tu": 0.45,
+          "den": 1.0
+        },
+        {
+          "loai": "chu",
+          "chu": "BÀI HỌC SA BÀN",
+          "y": 0.53,
+          "co": 86,
+          "mau": "#FFE600"
+        },
+        {
+          "loai": "avatar",
+          "id": "persona",
+          "bieu_cam": "binh_thuong",
+          "x": 0.6,
+          "y": 0.72,
+          "w": 0.36
+        }
+      ]
+    },
+    {
+      "id": "7_chot",
+      "template": "chot",
+      "voiceover": "audio/canh_7.mp3",
+      "layers": [
+        {
+          "loai": "avatar",
+          "id": "persona",
+          "bieu_cam": "cuoi_lon",
+          "x": 0.5,
+          "y": 0.6,
+          "w": 0.6,
+          "anim": "zoom_in"
+        },
+        {
+          "loai": "chu",
+          "chu": "12/11\nGẶP SINGAPORE",
+          "y": 0.22,
+          "co": 100,
+          "mau": "#FFE600"
+        }
+      ]
+    }
+  ]
+}

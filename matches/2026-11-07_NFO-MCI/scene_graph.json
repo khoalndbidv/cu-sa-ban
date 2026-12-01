@@ -1,0 +1,62 @@
+{
+  "match_id": "2026-11-07_NFO-MCI",
+  "duration_s": 50,
+  "voice_speed": 1.1,
+  "music": { "src": "audio/nhac_nen.mp3", "volume_db": -20, "fade_out_s": 1 },
+  "subtitle_y": 0.7,
+  "scenes": [
+    {
+      "id": "1_hook", "template": "hook", "voiceover": "audio/canh_1.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "kinh_ngac", "x": 0.5, "y": 0.6, "w": 0.78, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "FOREST 3 – 1\nMAN CITY", "y": 0.24, "co": 120, "mau": "#FFE600" }
+      ]
+    },
+    {
+      "id": "2_boi_canh", "template": "boi_canh", "voiceover": "audio/canh_2.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.32, "y": 0.6, "w": 0.5 },
+        { "loai": "chu", "chu": "VÒNG 10 · CITY THỨ 2\nFOREST NHÓM XUỐNG HẠNG", "y": 0.27, "co": 76, "mau": "#FFFFFF" }
+      ]
+    },
+    {
+      "id": "3_forest_2_0", "template": "ban_thang", "voiceover": "audio/canh_3.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "3a_jair", "tu": 0.0, "den": 0.46 },
+        { "loai": "sa_ban", "ten": "3b_delap_solo", "tu": 0.46, "den": 1.0 },
+        { "loai": "avatar", "id": "gvardiol_00", "bieu_cam": "that_vong", "x": 0.5, "y": 0.66, "w": 0.46, "tu": 0.12, "den": 0.3 },
+        { "loai": "avatar", "id": "jair_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.66, "w": 0.5, "anim": "zoom_in", "tu": 0.3, "den": 0.46 },
+        { "loai": "avatar", "id": "delap_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.66, "w": 0.5, "anim": "zoom_in", "tu": 0.76, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "4_cherki", "template": "ban_thang", "voiceover": "audio/canh_4.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "4a_cherki", "tu": 0.0, "den": 1.0 },
+        { "loai": "avatar", "id": "cherki_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.66, "w": 0.5, "anim": "zoom_in", "tu": 0.45, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "5_delap_3_1", "template": "ban_thang", "voiceover": "audio/canh_5.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "5a_delap_cot", "tu": 0.0, "den": 1.0 },
+        { "loai": "avatar", "id": "delap_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.66, "w": 0.56, "anim": "zoom_in", "tu": 0.48, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "6_bai_hoc", "template": "bai_hoc_sa_ban", "voiceover": "audio/canh_6.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "6a_mat_bong", "tu": 0.0, "den": 1.0 },
+        { "loai": "chu", "chu": "BÀI HỌC SA BÀN", "y": 0.53, "co": 86, "mau": "#FFE600" },
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.6, "y": 0.72, "w": 0.36 }
+      ]
+    },
+    {
+      "id": "7_chot", "template": "chot", "voiceover": "audio/canh_7.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "cuoi_lon", "x": 0.5, "y": 0.6, "w": 0.6, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "CITY KÉM ARSENAL\n6 ĐIỂM", "y": 0.22, "co": 100, "mau": "#FFE600" }
+      ]
+    }
+  ]
+}

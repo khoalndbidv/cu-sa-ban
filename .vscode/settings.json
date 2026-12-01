@@ -1,0 +1,19 @@
+{
+  "files.encoding": "utf8",
+  "editor.formatOnSave": true,
+  "json.schemas": [
+    {
+      "fileMatch": ["matches/*/play_by_play.json"],
+      "url": "./schemas/play_by_play.schema.json"
+    },
+    {
+      "fileMatch": ["matches/*/scene_graph.json"],
+      "url": "./schemas/scene_graph.schema.json"
+    }
+  ],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/node_modules": true
+  },
+  "python.terminal.useEnvFile": true
+}

@@ -1,0 +1,78 @@
+{
+  "match_id": "2026-11-08_MUN-AVL",
+  "duration_s": 50,
+  "voice_speed": 1.1,
+  "music": { "src": "audio/nhac_nen.mp3", "volume_db": -20, "fade_out_s": 1 },
+  "subtitle_y": 0.7,
+  "scenes": [
+    {
+      "id": "1_hook", "template": "hook", "voiceover": "audio/canh_1.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "kinh_ngac", "x": 0.5, "y": 0.6, "w": 0.78, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "4 – 4\nPHÚT 90+6", "y": 0.24, "co": 130, "mau": "#FFE600" }
+      ]
+    },
+    {
+      "id": "2_boi_canh", "template": "boi_canh", "voiceover": "audio/canh_2.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.32, "y": 0.6, "w": 0.5 },
+        { "loai": "chu", "chu": "OLD TRAFFORD · VÒNG 10\n7 TRẬN CHƯA THẮNG", "y": 0.27, "co": 84, "mau": "#FFFFFF" }
+      ]
+    },
+    {
+      "id": "3_villa_dan", "template": "ban_thang", "voiceover": "audio/canh_3.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "3a_alysson", "tu": 0.0, "den": 0.36 },
+        { "loai": "sa_ban", "ten": "3b_jackson", "tu": 0.36, "den": 1.0 },
+        { "loai": "avatar", "id": "alysson_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.14, "den": 0.36 },
+        { "loai": "avatar", "id": "jackson_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.56, "den": 0.74 },
+        { "loai": "chu", "chu": "NHANH NHẤT\nLỊCH SỬ MU", "y": 0.52, "co": 96, "mau": "#FF3B3B", "tu": 0.74, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "4_mu_go", "template": "ban_thang", "voiceover": "audio/canh_4.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "4a_bruno_pen", "tu": 0.0, "den": 0.45 },
+        { "loai": "sa_ban", "ten": "4b_tielemans", "tu": 0.45, "den": 1.0 },
+        { "loai": "avatar", "id": "fernandes_8", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.2, "den": 0.45 },
+        { "loai": "avatar", "id": "tielemans_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.66, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "5_villa_4_2", "template": "ban_thang", "voiceover": "audio/canh_5.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "5a_mcginn_pen", "tu": 0.0, "den": 0.42 },
+        { "loai": "sa_ban", "ten": "5b_goretzka", "tu": 0.42, "den": 1.0 },
+        { "loai": "avatar", "id": "mcginn_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.16, "den": 0.42 },
+        { "loai": "avatar", "id": "goretzka_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.6, "den": 0.8 },
+        { "loai": "avatar", "id": "persona", "bieu_cam": "om_dau", "x": 0.5, "y": 0.62, "w": 0.62, "tu": 0.8, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "6_nguoc_dong", "template": "ban_thang", "voiceover": "audio/canh_6.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "6a_zirkzee", "tu": 0.0, "den": 0.26 },
+        { "loai": "sa_ban", "ten": "6b_dorgu", "tu": 0.26, "den": 1.0 },
+        { "loai": "avatar", "id": "zirkzee_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.5, "anim": "zoom_in", "tu": 0.08, "den": 0.26 },
+        { "loai": "avatar", "id": "suzuki_00", "bieu_cam": "that_vong", "x": 0.5, "y": 0.64, "w": 0.42, "tu": 0.56, "den": 0.76 },
+        { "loai": "avatar", "id": "dorgu_00", "bieu_cam": "an_mung", "x": 0.5, "y": 0.64, "w": 0.56, "anim": "zoom_in", "tu": 0.76, "den": 1.0 }
+      ]
+    },
+    {
+      "id": "7_bai_hoc", "template": "bai_hoc_sa_ban", "voiceover": "audio/canh_7.mp3",
+      "layers": [
+        { "loai": "sa_ban", "ten": "7a_ra_cham_bong", "tu": 0.0, "den": 0.45 },
+        { "loai": "sa_ban", "ten": "7b_ra_hut", "tu": 0.45, "den": 1.0 },
+        { "loai": "chu", "chu": "BÀI HỌC SA BÀN", "y": 0.53, "co": 86, "mau": "#FFE600" },
+        { "loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.6, "y": 0.72, "w": 0.36 }
+      ]
+    },
+    {
+      "id": "8_chot", "template": "chot", "voiceover": "audio/canh_8.mp3",
+      "layers": [
+        { "loai": "avatar", "id": "persona", "bieu_cam": "cuoi_lon", "x": 0.5, "y": 0.6, "w": 0.6, "anim": "zoom_in" },
+        { "loai": "chu", "chu": "8 BÀN THẮNG\n2 LẦN GỠ HÒA", "y": 0.22, "co": 100, "mau": "#FFE600" }
+      ]
+    }
+  ]
+}

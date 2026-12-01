@@ -1,0 +1,409 @@
+{
+ "_ghi_chu": "U23 Việt Nam (đỏ) tấn công khung thành TRÊN, phòng ngự khung thành DƯỚI; Qatar áo trắng viền đỏ mận là mô phỏng (không nguồn nào ghi màu áo); thủ môn xanh lá. Vị trí minh họa, không phải tọa độ thật.",
+ "doi": {
+  "VIE": {
+   "mau": "#D7141A",
+   "vien": "#FFE600"
+  },
+  "QAT": {
+   "mau": "#F2F2F2",
+   "vien": "#7A1F3D"
+  }
+ },
+ "khung": [
+  {
+   "ten": "2_qatar_ghi",
+   "cau_thu": [
+    {
+     "doi": "VIE",
+     "o": [
+      0.5,
+      0.985
+     ],
+     "mau": "#2ECC71",
+     "ten": "VĂN BÌNH"
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.42,
+      0.85
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.55,
+      0.86
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.67,
+      0.85
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.45,
+      0.68
+     ]
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.2,
+      0.6
+     ],
+     "ten": "AL RAWI"
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.56,
+      0.78
+     ]
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.66,
+      0.66
+     ]
+    }
+   ],
+   "bong": [
+    0.2,
+    0.595
+   ],
+   "mui_ten": [
+    {
+     "tu": [
+      0.2,
+      0.6
+     ],
+     "den": [
+      0.24,
+      0.88
+     ],
+     "kieu": "chay",
+     "cong": 0.05,
+     "bong": true,
+     "mau": "#FF5A5A"
+    },
+    {
+     "tu": [
+      0.24,
+      0.88
+     ],
+     "den": [
+      0.575,
+      0.996
+     ],
+     "kieu": "chay",
+     "cong": -0.06,
+     "bong": true,
+     "mau": "#FF5A5A"
+    },
+    {
+     "tu": [
+      0.575,
+      0.996
+     ],
+     "den": [
+      0.52,
+      1.0
+     ],
+     "kieu": "chay",
+     "cong": 0,
+     "bong": true,
+     "mau": "#FF5A5A"
+    }
+   ],
+   "nhan": [
+    {
+     "o": [
+      0.5,
+      0.42
+     ],
+     "chu": "DỘI CỘT, VÀO LƯỚI",
+     "co": 64,
+     "mau": "#FF5A5A"
+    },
+    {
+     "o": [
+      0.5,
+      0.3
+     ],
+     "chu": "20'  0 – 1",
+     "co": 120,
+     "mau": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "ten": "4_bong_bat",
+   "vung": [
+    {
+     "tu": [
+      0.32,
+      0.1
+     ],
+     "den": [
+      0.66,
+      0.22
+     ],
+     "mau": "#FFD600"
+    }
+   ],
+   "cau_thu": [
+    {
+     "doi": "QAT",
+     "o": [
+      0.5,
+      0.015
+     ],
+     "mau": "#2ECC71"
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.4,
+      0.065
+     ]
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.57,
+      0.075
+     ]
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.68,
+      0.13
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.82,
+      0.2
+     ],
+     "ten": "MINH HOÀNG"
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.32,
+      0.32
+     ],
+     "ten": "MINH TÂM"
+    }
+   ],
+   "bong": [
+    0.82,
+    0.195
+   ],
+   "mui_ten": [
+    {
+     "tu": [
+      0.82,
+      0.195
+     ],
+     "den": [
+      0.565,
+      0.08
+     ],
+     "kieu": "chuyen",
+     "cong": 0.12,
+     "bong": true,
+     "mau": "#FFFFFF"
+    },
+    {
+     "tu": [
+      0.565,
+      0.08
+     ],
+     "den": [
+      0.44,
+      0.17
+     ],
+     "kieu": "chuyen",
+     "cong": 0.1,
+     "bong": true,
+     "mau": "#FF5A5A"
+    },
+    {
+     "tu": [
+      0.32,
+      0.315
+     ],
+     "den": [
+      0.43,
+      0.18
+     ],
+     "kieu": "chay",
+     "cong": 0,
+     "mau": "#00E5FF"
+    },
+    {
+     "tu": [
+      0.44,
+      0.17
+     ],
+     "den": [
+      0.46,
+      0.0
+     ],
+     "kieu": "chay",
+     "cong": 0,
+     "bong": true,
+     "mau": "#00E5FF"
+    }
+   ],
+   "nhan": [
+    {
+     "o": [
+      0.5,
+      0.45
+     ],
+     "chu": "BÓNG BẬT RA",
+     "co": 80,
+     "mau": "#FFE600"
+    },
+    {
+     "o": [
+      0.5,
+      0.52
+     ],
+     "chu": "= CỦA NGƯỜI BĂNG VÀO",
+     "co": 62,
+     "mau": "#00E5FF"
+    }
+   ]
+  },
+  {
+   "ten": "5_cuu_thua",
+   "cau_thu": [
+    {
+     "doi": "VIE",
+     "o": [
+      0.5,
+      0.985
+     ],
+     "mau": "#2ECC71",
+     "ten": "VĂN BÌNH"
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.38,
+      0.84
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.6,
+      0.85
+     ]
+    },
+    {
+     "doi": "VIE",
+     "o": [
+      0.45,
+      0.7
+     ]
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.62,
+      0.6
+     ],
+     "ten": "AL RAWI"
+    },
+    {
+     "doi": "QAT",
+     "o": [
+      0.3,
+      0.72
+     ]
+    }
+   ],
+   "bong": [
+    0.62,
+    0.595
+   ],
+   "mui_ten": [
+    {
+     "tu": [
+      0.5,
+      0.985
+     ],
+     "den": [
+      0.42,
+      0.97
+     ],
+     "kieu": "chay",
+     "cong": 0,
+     "mau": "#00E5FF"
+    },
+    {
+     "tu": [
+      0.62,
+      0.595
+     ],
+     "den": [
+      0.43,
+      0.965
+     ],
+     "kieu": "chay",
+     "cong": 0.04,
+     "bong": true,
+     "mau": "#FF5A5A"
+    }
+   ],
+   "nhan": [
+    {
+     "o": [
+      0.5,
+      0.4
+     ],
+     "chu": "77'  CỨU THUA!",
+     "co": 100,
+     "mau": "#00E5FF"
+    }
+   ]
+  },
+  {
+   "ten": "6_bang",
+   "_nguon": "Thanh Niên + Nhân Dân: VN 7 điểm, Qatar 5 điểm chung cuộc",
+   "bang": {
+    "o": [
+     0.5,
+     0.25
+    ],
+    "tieu_de": "GIA LAI VTV CUP · CHUNG CUỘC",
+    "dong": [
+     [
+      "1",
+      "U23 VIỆT NAM",
+      "7",
+      "noi_bat"
+     ],
+     [
+      "2",
+      "U23 QATAR",
+      "5"
+     ]
+    ]
+   }
+  }
+ ]
+}

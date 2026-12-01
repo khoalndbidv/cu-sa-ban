@@ -1,0 +1,23 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+*.mp4
+*.mov
+*.wav
+*.mp3
+render/out/
+render/public/job/
+.DS_Store
+# Hóa đơn, email chứa thông tin cá nhân — chỉ lưu trên máy
+docs/giay_phep/
+
+# Bản public: không đưa ảnh/font nhị phân, dữ liệu render và thu nhập
+*.png
+*.jpg
+*.jpeg
+*.ttf
+*.pdf
+*.pyc
+render/public/
+analytics/thu_nhap.csv

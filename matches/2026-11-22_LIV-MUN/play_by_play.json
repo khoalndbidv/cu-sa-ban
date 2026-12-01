@@ -1,0 +1,39 @@
+{
+  "match_id": "2026-11-22_LIV-MUN",
+  "competition": "Premier League",
+  "round": 11,
+  "date": "2026-11-22",
+  "venue": "Anfield",
+  "home": {"code": "LIV", "name": "Liverpool", "kit_primary": "#D7141A", "kit_secondary": "#FFFFFF"},
+  "away": {"code": "MUN", "name": "Manchester United", "kit_primary": "#F2F2F2", "kit_secondary": "#141414"},
+  "score": {"home": 4, "away": 0},
+  "events": [
+    {"minute": 8, "type": "red_card", "team": "away", "player_id": "yoro_00",
+     "description_vi": "Yoro phạm lỗi với Isak khi là người cuối cùng sau đường chuyền dài; De Ligt đứng sai vị trí. Thẻ đỏ gây tranh cãi.", "verified": true},
+    {"minute": 10, "type": "goal", "team": "home", "player_id": "szoboszlai_8", "body_part": "other",
+     "build_up": [{"action": "sut_chan", "player_id": "szoboszlai_8", "note": "Sút phạt trực tiếp, bóng vào góc thấp"}],
+     "description_vi": "Szoboszlai đá phạt trực tiếp 1–0", "verified": true},
+    {"minute": 13, "type": "goal", "team": "home", "player_id": "wirtz_7", "assist_player_id": "ngumoha_00", "body_part": "other",
+     "build_up": [{"action": "tat_canh", "player_id": "ngumoha_00", "note": "Ngumoha chuyền/tạt vào"},
+                  {"action": "sut_chan", "player_id": "wirtz_7", "note": "Wirtz dứt điểm (nguồn tả khác nhau: móc/vô-lê/chuyển hướng)"}],
+     "description_vi": "Wirtz 2–0", "verified": true},
+    {"minute": 66, "type": "goal", "team": "home", "player_id": "ngumoha_00", "assist_player_id": "barcola_00", "body_part": "other",
+     "build_up": [{"action": "dem_bong", "player_id": "barcola_00", "note": "Barcola băng xuống"},
+                  {"action": "sut_chan", "player_id": "ngumoha_00", "note": "Ngumoha dứt điểm cự ly gần"}],
+     "description_vi": "Ngumoha 3–0", "verified": true},
+    {"minute": 82, "type": "goal", "team": "home", "player_id": "munoz_00", "assist_player_id": "wirtz_7", "body_part": "other",
+     "build_up": [{"action": "chuyen_ngan", "player_id": "wirtz_7", "note": "Wirtz chuyền"},
+                  {"action": "sut_chan", "player_id": "munoz_00", "note": "Muñoz (dự bị) dứt điểm"}],
+     "description_vi": "Muñoz 4–0 (VAVEL không ghi kiến tạo của Wirtz)", "verified": true},
+    {"minute": null, "type": "save", "team": "away", "player_id": "lammens_00",
+     "description_vi": "Lammens cứu thua nhiều lần (ESPN: 7 pha)", "verified": true}
+  ],
+  "stats": {},
+  "sources": [
+    "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-manchester-united_mtc21883249/live-commentary.shtml",
+    "https://www.vavel.com/en/football/2026/11/22/1280260-liverpool-vs-manchester-united-live-score-premier-league.html",
+    "https://www.espn.com/soccer/match/_/gameId/401878755/manchester-united-liverpool",
+    "https://www.flashscore.com/news/premier-league-liverpool-manchester-united-live-updates-november-22-2026/YqgTIR8F/"
+  ],
+  "standings_after": {"LIV": "4 (21 điểm)", "MUN": "19 (8 điểm)"}
+}

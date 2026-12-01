@@ -1,0 +1,22 @@
+{
+  "_ghi_chu": "Bảng chọn nhạc theo không khí. Mỗi không khí là danh sách file trong assets/music/ (không lời trước). Bộ dựng chọn bài ÍT DÙNG GẦN ĐÂY NHẤT trong danh sách để tránh lặp. Bài 12, 13 có lời → không đưa vào danh sách dưới giọng đọc.",
+  "bai": {
+    "00_ruff_money.mp3": {"ten": "Ruff Money", "nghe_si": "The Grey Room / Clark Sims", "loi": false},
+    "01_survival_mode.mp3": {"ten": "Survival Mode", "nghe_si": "Blue Deer Studio", "loi": false},
+    "02_ego_chall.mp3": {"ten": "Ego Chall", "nghe_si": "Blue Deer Studio", "loi": false},
+    "03_vibe_check.mp3": {"ten": "Vibe Check", "nghe_si": "Blue Deer Studio", "loi": false},
+    "09_taking_flight.mp3": {"ten": "Taking Flight", "nghe_si": "Blue Deer Studio", "loi": false},
+    "10_cutscene_crush.mp3": {"ten": "Cutscene Crush", "nghe_si": "Blue Deer Studio", "loi": false},
+    "11_air_on_the_g_string.mp3": {"ten": "Air on the G String (J.S. Bach)", "nghe_si": "Golden Cut Reborn", "loi": false},
+    "12_drop_top.mp3": {"ten": "Drop Top (feat. Augustus Banks)", "nghe_si": "half.cool", "loi": true},
+    "13_mary_go_round.mp3": {"ten": "Mary Go Round (feat. Josh Gray)", "nghe_si": "half.cool", "loi": true}
+  },
+  "khong_khi": {
+    "binh_thuong": ["00_ruff_money.mp3", "03_vibe_check.mp3", "01_survival_mode.mp3"],
+    "nguoc_dong": ["01_survival_mode.mp3", "02_ego_chall.mp3"],
+    "cang_thang": ["02_ego_chall.mp3", "01_survival_mode.mp3"],
+    "thang_dam": ["03_vibe_check.mp3", "00_ruff_money.mp3"],
+    "cam_xuc": ["11_air_on_the_g_string.mp3"],
+    "video_dai": ["10_cutscene_crush.mp3", "09_taking_flight.mp3", "00_ruff_money.mp3"]
+  }
+}

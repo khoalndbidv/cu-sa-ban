@@ -1,0 +1,38 @@
+{
+  "match_id": "2026-11-07_NFO-MCI",
+  "competition": "Premier League",
+  "round": 10,
+  "date": "2026-11-07",
+  "venue": "City Ground",
+  "home": { "code": "NFO", "name": "Nottingham Forest", "kit_primary": "#DD0000", "kit_secondary": "#FFFFFF" },
+  "away": { "code": "MCI", "name": "Manchester City", "kit_primary": "#6CABDD", "kit_secondary": "#FFFFFF" },
+  "score": { "home": 3, "away": 1 },
+  "events": [
+    { "minute": 6, "type": "goal", "team": "home", "player_id": "jair_00", "description_vi": "Jair Cunha cướp bóng từ Gvardiol, tự đi vào vòng cấm dứt điểm, 1–0 (5' theo NBC, 6' theo VAVEL)", "verified": true },
+    { "minute": 18, "type": "goal", "team": "home", "player_id": "delap_00", "description_vi": "Delap đi bóng từ giữa sân (khoảng 50 yard) rồi sút tung lưới, 2–0", "verified": true },
+    { "minute": 52, "type": "goal", "team": "away", "player_id": "cherki_00", "description_vi": "Cherki dứt điểm một chạm (vô lê) vào góc cao, 2–1", "verified": true },
+    { "minute": 73, "type": "goal", "team": "home", "player_id": "delap_00", "description_vi": "Delap sút, bóng chạm cột dọc rồi vào lưới, 3–1 (phản công — chi tiết Gibbs-White chỉ NBC)", "verified": true }
+  ],
+  "stats": {},
+  "facts": [
+    "Trước trận: City thứ 2, 21 điểm; Forest trong nhóm 3 đội cuối (VAVEL: thứ 19) (VAVEL, NBC, Flashscore)",
+    "Sau trận: Forest thoát nhóm xuống hạng, MU rơi vào nhóm này (NBC, Flashscore)",
+    "City kém Arsenal đầu bảng 6 điểm (NBC, nigfooty)",
+    "Thất bại thứ 3 của City mùa này: 21 điểm sau 9 trận = 7 thắng 2 thua trước trận (VAVEL, Wikipedia)",
+    "Delap trưởng thành từ lò đào tạo Man City (NBC: 'ex-City academy prospect'; tìm kiếm: 'against his former club')"
+  ],
+  "conflicts": [
+    "Phút bàn của Jair Cunha: 5' (NBC) hay 6' (VAVEL) → kịch bản nói 'chưa đầy mười phút'",
+    "City thua 3 trận Ngoại hạng Anh liên tiếp: chỉ Flashscore → không dùng",
+    "Haaland bị Jair Cunha cản trên vạch vôi: chỉ NBC → không dùng",
+    "City kiểm soát bóng 74% nhưng chỉ 3 cú sút sau 40 phút: chỉ NBC → không dùng",
+    "NBC tự mâu thuẫn về Delap (cựu tiền đạo Chelsea / sản phẩm lò City) → chỉ nói 'đội bóng cũ'"
+  ],
+  "sources": [
+    "https://www.nbcsports.com/soccer/live/nottingham-forest-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-november-7",
+    "https://www.vavel.com/en-us/soccer/2026/11/07/1278404-nottingham-forest-vs-manchester-city-live-score-premier-league.html",
+    "https://www.flashscore.co.uk/news/football-premier-league-live-scores-results-gameweek-10/2BFbIO7C/",
+    "https://www.nigfooty.com/2026/11/premier-league-matchday-10-results-so_01703560315.html",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_City_F.C._season"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "ms-python.python",
+    "redhat.vscode-yaml",
+    "yzhang.markdown-all-in-one",
+    "esbenp.prettier-vscode",
+    "mechatroner.rainbow-csv"
+  ]
+}

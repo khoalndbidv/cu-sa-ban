@@ -1,0 +1,36 @@
+{
+  "match_id": "2026-11-07_ARS-HUL",
+  "competition": "Premier League",
+  "round": 10,
+  "date": "2026-11-07",
+  "venue": "Emirates Stadium",
+  "home": { "code": "ARS", "name": "Arsenal", "kit_primary": "#EF0107", "kit_secondary": "#FFFFFF" },
+  "away": { "code": "HUL", "name": "Hull City", "kit_primary": "#F5A12D", "kit_secondary": "#111111" },
+  "score": { "home": 1, "away": 0 },
+  "events": [
+    {
+      "minute": 72, "type": "goal", "team": "home", "player_id": "odegaard_8",
+      "build_up": [
+        { "action": "sut_chan", "note": "Cú sút bị thủ môn Hull cản, bóng bật ra trong vòng cấm (người sút: Madueke — chỉ ESPN)" },
+        { "action": "sut_chan", "player_id": "odegaard_8", "note": "Ødegaard nhanh chân nhất, đá bồi" }
+      ],
+      "description_vi": "Ødegaard đá bồi bóng bật ra trong vòng cấm, 1–0", "verified": true
+    }
+  ],
+  "stats": {},
+  "facts": [
+    "Hết hiệp một 0–0 (bàn duy nhất ở phút 72) (ESPN, Flashscore)",
+    "Arsenal đầu bảng, 27 điểm sau 10 trận (nigfooty; ESPN: hơn 6 điểm; NBC: City kém Arsenal 6 điểm)",
+    "Ødegaard là đội trưởng Arsenal"
+  ],
+  "conflicts": [
+    "Người sút trước khi bóng bật ra (Madueke): chỉ ESPN → không nêu tên",
+    "Merino, Eze vào sân phút 69 và Madueke bỏ lỡ đối mặt: chỉ ESPN → không dùng",
+    "Bài 'The Wrap' của premierleague.com nói Arsenal thua Newcastle: mâu thuẫn với mọi nguồn khác, có thể là bài mùa khác → bỏ qua"
+  ],
+  "sources": [
+    "https://www.espn.com/soccer/story/_/id/50407244/arsenal-hull-city-live-commentary-score-latest-updates-result-premier-league-2026-27",
+    "https://www.flashscore.co.uk/news/football-premier-league-live-scores-results-gameweek-10/2BFbIO7C/",
+    "https://www.nigfooty.com/2026/11/premier-league-matchday-10-results-so_01703560315.html"
+  ]
+}

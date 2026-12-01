@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scene_graph",
+  "description": "Danh sách cảnh để render bằng pipeline/render.py → Remotion. Thời điểm mỗi cảnh tính tự động từ độ dài file giọng; 'tu'/'den' là tỉ lệ 0–1 trong cảnh.",
+  "type": "object",
+  "required": ["match_id", "duration_s", "scenes"],
+  "properties": {
+    "match_id": { "type": "string" },
+    "duration_s": { "type": "number", "maximum": 60, "description": "Thời lượng mục tiêu; render.py cảnh báo nếu giọng dài hơn" },
+    "voice_speed": { "type": "number", "minimum": 0.8, "maximum": 1.5, "default": 1.0 },
+    "music": {
+      "type": "object",
+      "anyOf": [{ "required": ["src"] }, { "required": ["khong_khi"] }],
+      "properties": {
+        "src": { "type": "string", "description": "Đường dẫn trong thư mục trận" },
+        "khong_khi": { "enum": ["binh_thuong", "nguoc_dong", "cang_thang", "thang_dam", "cam_xuc", "video_dai"], "description": "Tự chọn nhạc theo không khí (assets/music/nhac.json)" },
+        "volume_db": { "type": "number", "default": -20 },
+        "fade_out_s": { "type": "number", "default": 1 }
+      }
+    },
+    "subtitle_y": { "type": "number", "minimum": 0, "maximum": 1 },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "template", "voiceover"],
+        "properties": {
+          "id": { "type": "string" },
+          "template": { "type": "string", "description": "Loại cảnh: hook, boi_canh, ban_thang, ky_luc, don_ep, bai_hoc_sa_ban, chot…" },
+          "voiceover": { "type": "string", "description": "File giọng trong thư mục trận, ví dụ audio/canh_1.mp3" },
+          "layers": { "type": "array", "items": { "$ref": "#/$defs/layer" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "layer": {
+      "type": "object",
+      "required": ["loai"],
+      "properties": {
+        "loai": { "enum": ["sa_ban", "avatar", "chu", "ban_thang"] },
+        "kieu": { "enum": ["danh_dau", "sut", "got"], "description": "ban_thang: đánh đầu, sút hay đánh gót" },
+        "t_cham": { "type": "number", "minimum": 0, "maximum": 1, "description": "ban_thang: lúc bóng chạm (tỉ lệ 0–1 của CẢNH), canh theo chữ 'đánh đầu'/'dứt điểm' trong lời bình" },
+        "chu2": { "type": "string", "description": "ban_thang: chữ phụ dưới tỷ số" },
+        "ten": { "type": "string", "description": "sa_ban: tên khung trong sa_ban.json" },
+        "id": { "type": "string", "description": "avatar: 'persona' hoặc ID cầu thủ" },
+        "bieu_cam": { "enum": ["binh_thuong", "an_mung", "that_vong", "kinh_ngac", "tuc_gian", "cuoi_lon", "cam_thuoc", "om_dau"] },
+        "chu": { "type": "string", "description": "chu: nội dung, \\n để xuống dòng" },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "w": { "type": "number" },
+        "co": { "type": "number", "description": "chu: cỡ chữ px trên khung 1080x1920" },
+        "mau": { "type": "string" },
+        "anim": { "enum": ["zoom_in", "none"] },
+        "tu": { "type": "number", "minimum": 0, "maximum": 1, "default": 0 },
+        "den": { "type": "number", "minimum": 0, "maximum": 1, "default": 1 }
+      }
+    }
+  }
+}

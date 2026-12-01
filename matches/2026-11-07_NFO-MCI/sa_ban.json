@@ -1,0 +1,470 @@
+{
+  "_ghi_chu": "Mọi khung vẽ khung thành TRÊN. Cảnh 3, 5, 6: Forest tấn công, City giữ khung thành (thủ môn City xanh lá). Cảnh 4: City tấn công, Forest giữ khung thành (thủ môn Forest vàng). Vị trí là minh họa. Người chuyền cho Cherki không nêu tên (nguồn mâu thuẫn).",
+  "doi": {
+    "NFO": {
+      "mau": "#DD0000",
+      "vien": "#FFFFFF"
+    },
+    "MCI": {
+      "mau": "#6CABDD",
+      "vien": "#FFFFFF"
+    }
+  },
+  "khung": [
+    {
+      "ten": "3a_jair",
+      "cau_thu": [
+        {
+          "doi": "MCI",
+          "o": [
+            0.5,
+            0.015
+          ],
+          "mau": "#2ECC71"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.38,
+            0.22
+          ],
+          "ten": "GVARDIOL"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.66,
+            0.12
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.58,
+            0.21
+          ],
+          "ten": "JAIR"
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.78,
+            0.26
+          ]
+        }
+      ],
+      "bong": [
+        0.42,
+        0.215
+      ],
+      "mui_ten": [
+        {
+          "tu": [
+            0.42,
+            0.215
+          ],
+          "den": [
+            0.47,
+            0.12
+          ],
+          "kieu": "chay",
+          "cong": 0.1,
+          "mau": "#FF5A5A",
+          "bong": true
+        },
+        {
+          "tu": [
+            0.47,
+            0.12
+          ],
+          "den": [
+            0.55,
+            0.0
+          ],
+          "kieu": "chay",
+          "cong": 0,
+          "bong": true
+        }
+      ],
+      "nhan": [
+        {
+          "o": [
+            0.5,
+            0.36
+          ],
+          "chu": "MẤT BÓNG, 1 – 0",
+          "co": 96,
+          "mau": "#FFE600"
+        }
+      ]
+    },
+    {
+      "ten": "3b_delap_solo",
+      "cau_thu": [
+        {
+          "doi": "MCI",
+          "o": [
+            0.5,
+            0.015
+          ],
+          "mau": "#2ECC71"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.34,
+            0.22
+          ]
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.66,
+            0.26
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.46,
+            0.5
+          ],
+          "ten": "DELAP"
+        }
+      ],
+      "bong": [
+        0.47,
+        0.485
+      ],
+      "mui_ten": [
+        {
+          "tu": [
+            0.47,
+            0.485
+          ],
+          "den": [
+            0.5,
+            0.14
+          ],
+          "kieu": "chay",
+          "cong": 0.08,
+          "bong": true
+        },
+        {
+          "tu": [
+            0.5,
+            0.14
+          ],
+          "den": [
+            0.45,
+            0.0
+          ],
+          "kieu": "chay",
+          "cong": 0,
+          "bong": true
+        }
+      ],
+      "nhan": [
+        {
+          "o": [
+            0.5,
+            0.36
+          ],
+          "chu": "18'   2 – 0",
+          "co": 110,
+          "mau": "#FFE600"
+        },
+        {
+          "o": [
+            0.76,
+            0.42
+          ],
+          "chu": "TỪ GIỮA SÂN",
+          "co": 52,
+          "mau": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "ten": "4a_cherki",
+      "cau_thu": [
+        {
+          "doi": "NFO",
+          "o": [
+            0.5,
+            0.015
+          ],
+          "mau": "#FFE600"
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.42,
+            0.11
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.7,
+            0.13
+          ]
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.6,
+            0.18
+          ],
+          "ten": "CHERKI"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.14,
+            0.32
+          ]
+        }
+      ],
+      "bong": [
+        0.15,
+        0.31
+      ],
+      "mui_ten": [
+        {
+          "tu": [
+            0.15,
+            0.31
+          ],
+          "den": [
+            0.59,
+            0.17
+          ],
+          "kieu": "chuyen",
+          "cong": -0.2,
+          "bong": true
+        },
+        {
+          "tu": [
+            0.59,
+            0.17
+          ],
+          "den": [
+            0.44,
+            0.0
+          ],
+          "kieu": "chay",
+          "cong": 0,
+          "bong": true
+        }
+      ],
+      "nhan": [
+        {
+          "o": [
+            0.5,
+            0.36
+          ],
+          "chu": "52'   2 – 1",
+          "co": 110,
+          "mau": "#FFE600"
+        },
+        {
+          "o": [
+            0.5,
+            0.26
+          ],
+          "chu": "VÔ LÊ GÓC CAO",
+          "co": 52,
+          "mau": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "ten": "5a_delap_cot",
+      "cau_thu": [
+        {
+          "doi": "MCI",
+          "o": [
+            0.47,
+            0.015
+          ],
+          "mau": "#2ECC71"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.5,
+            0.11
+          ]
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.36,
+            0.14
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.7,
+            0.13
+          ],
+          "ten": "DELAP"
+        }
+      ],
+      "bong": [
+        0.68,
+        0.12
+      ],
+      "mui_ten": [
+        {
+          "tu": [
+            0.68,
+            0.12
+          ],
+          "den": [
+            0.565,
+            0.0
+          ],
+          "kieu": "chay",
+          "cong": -0.1,
+          "bong": true
+        },
+        {
+          "tu": [
+            0.565,
+            0.0
+          ],
+          "den": [
+            0.53,
+            0.0
+          ],
+          "kieu": "chuyen",
+          "cong": 0,
+          "mau": "#FFE600",
+          "bong": true
+        }
+      ],
+      "nhan": [
+        {
+          "o": [
+            0.5,
+            0.36
+          ],
+          "chu": "73'   3 – 1",
+          "co": 110,
+          "mau": "#FFE600"
+        },
+        {
+          "o": [
+            0.5,
+            0.26
+          ],
+          "chu": "CHẠM CỘT, VÀO! CÚ ĐÚP",
+          "co": 52,
+          "mau": "#FF5A5A"
+        }
+      ]
+    },
+    {
+      "ten": "6a_mat_bong",
+      "cau_thu": [
+        {
+          "doi": "MCI",
+          "o": [
+            0.5,
+            0.015
+          ],
+          "mau": "#2ECC71"
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.36,
+            0.28
+          ]
+        },
+        {
+          "doi": "MCI",
+          "o": [
+            0.7,
+            0.22
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.58,
+            0.33
+          ]
+        },
+        {
+          "doi": "NFO",
+          "o": [
+            0.36,
+            0.17
+          ]
+        }
+      ],
+      "bong": [
+        0.37,
+        0.27
+      ],
+      "mui_ten": [
+        {
+          "tu": [
+            0.37,
+            0.27
+          ],
+          "den": [
+            0.57,
+            0.32
+          ],
+          "kieu": "chuyen",
+          "cong": 0.1,
+          "mau": "#FF5A5A",
+          "bong": true
+        },
+        {
+          "tu": [
+            0.57,
+            0.32
+          ],
+          "den": [
+            0.37,
+            0.16
+          ],
+          "kieu": "chuyen",
+          "cong": 0,
+          "mau": "#FFD600",
+          "bong": true
+        },
+        {
+          "tu": [
+            0.37,
+            0.16
+          ],
+          "den": [
+            0.47,
+            0.0
+          ],
+          "kieu": "chay",
+          "cong": 0,
+          "bong": true
+        }
+      ],
+      "nhan": [
+        {
+          "o": [
+            0.5,
+            0.42
+          ],
+          "chu": "MẤT BÓNG = BỊ PHẢN CÔNG",
+          "co": 64,
+          "mau": "#FF5A5A"
+        }
+      ]
+    }
+  ]
+}

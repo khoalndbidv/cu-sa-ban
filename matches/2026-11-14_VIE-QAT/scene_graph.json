@@ -1,0 +1,59 @@
+{
+  "match_id": "2026-11-14_VIE-QAT",
+  "duration_s": 45,
+  "voice_speed": 1.1,
+  "music": {"khong_khi": "nguoc_dong", "volume_db": -20, "fade_out_s": 1},
+  "subtitle_y": 0.7,
+  "scenes": [
+    {
+      "id": "1_hook", "template": "hook", "voiceover": "audio/canh_1.mp3",
+      "layers": [
+        {"loai": "avatar", "id": "persona", "bieu_cam": "kinh_ngac", "x": 0.5, "y": 0.6, "w": 0.78, "anim": "zoom_in"},
+        {"loai": "chu", "chu": "1 – 1\nVÔ ĐỊCH!", "y": 0.19, "co": 130, "mau": "#FFE600"}
+      ]
+    },
+    {
+      "id": "2_qatar_ghi", "template": "boi_canh", "voiceover": "audio/canh_2.mp3",
+      "layers": [
+        {"loai": "sa_ban", "ten": "2_qatar_ghi"}
+      ]
+    },
+    {
+      "id": "3_ban_go", "template": "ban_thang", "voiceover": "audio/canh_3.mp3",
+      "layers": [
+        {"loai": "ban_thang", "kieu": "sut", "id": "minhtam_00", "t_cham": 0.77, "chu": "1 – 1", "chu2": "ĐẦU HIỆP 2"}
+      ]
+    },
+    {
+      "id": "4_bai_hoc", "template": "bai_hoc_sa_ban", "voiceover": "audio/canh_4.mp3",
+      "layers": [
+        {"loai": "sa_ban", "ten": "4_bong_bat"},
+        {"loai": "chu", "chu": "BÀI HỌC SA BÀN", "y": 0.36, "co": 86, "mau": "#FFE600"},
+        {"loai": "avatar", "id": "persona", "bieu_cam": "binh_thuong", "x": 0.76, "y": 0.85, "w": 0.3}
+      ]
+    },
+    {
+      "id": "5_giu_ty_so", "template": "boi_canh", "voiceover": "audio/canh_5.mp3",
+      "layers": [
+        {"loai": "avatar", "id": "williams_00", "bieu_cam": "that_vong", "x": 0.5, "y": 0.6, "w": 0.55, "tu": 0.0, "den": 0.42, "anim": "zoom_in"},
+        {"loai": "chu", "chu": "75'  RỜI SÂN BẰNG CÁNG", "y": 0.22, "co": 76, "mau": "#FFFFFF", "tu": 0.0, "den": 0.42},
+        {"loai": "sa_ban", "ten": "5_cuu_thua", "tu": 0.42, "den": 1.0}
+      ]
+    },
+    {
+      "id": "6_bang_diem", "template": "bxh", "voiceover": "audio/canh_6.mp3",
+      "layers": [
+        {"loai": "sa_ban", "ten": "6_bang"},
+        {"loai": "chu", "chu": "VÔ ĐỊCH · BẤT BẠI", "y": 0.5, "co": 96, "mau": "#FFE600", "tu": 0.3},
+        {"loai": "chu", "chu": "MINH TÂM: 3 BÀN", "y": 0.6, "co": 80, "mau": "#FFFFFF", "tu": 0.7}
+      ]
+    },
+    {
+      "id": "7_chot", "template": "chot", "voiceover": "audio/canh_7.mp3",
+      "layers": [
+        {"loai": "avatar", "id": "persona", "bieu_cam": "cuoi_lon", "x": 0.5, "y": 0.6, "w": 0.6, "anim": "zoom_in"},
+        {"loai": "chu", "chu": "AI HAY NHẤT?", "y": 0.22, "co": 130, "mau": "#FFE600"}
+      ]
+    }
+  ]
+}

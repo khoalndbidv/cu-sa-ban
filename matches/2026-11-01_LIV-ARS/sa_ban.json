@@ -1,0 +1,151 @@
+{
+  "_ghi_chu": "Liverpool giữ khung thành TRÊN (hiệp có bàn thắng), Arsenal tấn công lên. Cảnh 5: Liverpool tấn công khung thành DƯỚI. Vị trí là minh họa, không phải tọa độ thật.",
+  "doi": {
+    "LIV": { "mau": "#C8102E", "vien": "#141414" },
+    "ARS": { "mau": "#EF0107", "vien": "#FFFFFF" }
+  },
+  "khung": [
+    {
+      "ten": "3a_phat_bong_ngan",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.50, 0.03], "mau": "#FFE600" },
+        { "doi": "LIV", "o": [0.27, 0.09] },
+        { "doi": "LIV", "o": [0.70, 0.09] },
+        { "doi": "ARS", "o": [0.38, 0.16] },
+        { "doi": "ARS", "o": [0.58, 0.18] },
+        { "doi": "ARS", "o": [0.80, 0.24] },
+        { "doi": "ARS", "o": [0.45, 0.26], "ten": "HAVERTZ" },
+        { "doi": "ARS", "o": [0.74, 0.40], "ten": "RICE" }
+      ],
+      "bong": [0.50, 0.045],
+      "mui_ten": [
+        { "tu": [0.49, 0.04], "den": [0.29, 0.085], "kieu": "chuyen", "cong": 0.15 }
+      ]
+    },
+    {
+      "ten": "3b_doat_bong",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.50, 0.03], "mau": "#FFE600" },
+        { "doi": "LIV", "o": [0.25, 0.085] },
+        { "doi": "LIV", "o": [0.70, 0.09] },
+        { "doi": "ARS", "o": [0.33, 0.115] },
+        { "doi": "ARS", "o": [0.58, 0.18] },
+        { "doi": "ARS", "o": [0.80, 0.24] },
+        { "doi": "ARS", "o": [0.45, 0.26], "ten": "HAVERTZ" },
+        { "doi": "ARS", "o": [0.74, 0.40], "ten": "RICE" }
+      ],
+      "bong": [0.36, 0.105],
+      "mui_ten": [
+        { "tu": [0.37, 0.12], "den": [0.78, 0.23], "kieu": "chuyen", "cong": 0.1 }
+      ],
+      "nhan": [ { "o": [0.33, 0.165], "chu": "ĐOẠT!", "co": 44, "mau": "#FFE600" } ]
+    },
+    {
+      "ten": "3c_tat_canh",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.52, 0.03], "mau": "#FFE600" },
+        { "doi": "LIV", "o": [0.55, 0.095] },
+        { "doi": "LIV", "o": [0.72, 0.07] },
+        { "doi": "ARS", "o": [0.80, 0.24] },
+        { "doi": "ARS", "o": [0.93, 0.11], "ten": "RICE" },
+        { "doi": "ARS", "o": [0.36, 0.065], "ten": "HAVERTZ" }
+      ],
+      "bong": [0.895, 0.12],
+      "mui_ten": [
+        { "tu": [0.76, 0.40], "den": [0.93, 0.155], "kieu": "chay", "cong": 0.15 },
+        { "tu": [0.79, 0.215], "den": [0.885, 0.165], "kieu": "chuyen", "cong": 0 },
+        { "tu": [0.87, 0.115], "den": [0.42, 0.075], "kieu": "chuyen", "cong": -0.04 },
+        { "tu": [0.45, 0.25], "den": [0.37, 0.105], "kieu": "chay", "cong": 0.12 }
+      ]
+    },
+    {
+      "ten": "3d_dem_bong",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.60, 0.03], "mau": "#FFE600" },
+        { "doi": "LIV", "o": [0.55, 0.095] },
+        { "doi": "LIV", "o": [0.72, 0.07] },
+        { "doi": "ARS", "o": [0.93, 0.11], "ten": "RICE" },
+        { "doi": "ARS", "o": [0.36, 0.065], "ten": "HAVERTZ" }
+      ],
+      "bong": [0.45, -0.015],
+      "mui_ten": [
+        { "tu": [0.385, 0.05], "den": [0.44, 0.0], "kieu": "chay", "cong": 0 }
+      ],
+      "nhan": [ { "o": [0.50, 0.32], "chu": "1 – 0", "co": 120, "mau": "#FFE600" } ]
+    },
+    {
+      "ten": "5a_doi_xa",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.84, 0.86], "ten": "WIRTZ" },
+        { "doi": "ARS", "o": [0.62, 0.90] },
+        { "doi": "ARS", "o": [0.66, 0.93] },
+        { "doi": "ARS", "o": [0.70, 0.96] }
+      ],
+      "mui_ten": [
+        { "tu": [0.82, 0.86], "den": [0.52, 0.995], "kieu": "chay", "cong": 0.25 }
+      ],
+      "nhan": [ { "o": [0.50, 0.74], "chu": "DỘI XÀ!", "co": 90, "mau": "#FFE600" } ]
+    },
+    {
+      "ten": "5b_vot_xa",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.12, 0.80] },
+        { "doi": "LIV", "o": [0.44, 0.935], "ten": "MAC ALLISTER" },
+        { "doi": "ARS", "o": [0.62, 0.93] },
+        { "doi": "ARS", "o": [0.30, 0.95] }
+      ],
+      "mui_ten": [
+        { "tu": [0.13, 0.81], "den": [0.43, 0.92], "kieu": "chuyen", "cong": 0.15 },
+        { "tu": [0.45, 0.95], "den": [0.50, 1.03], "kieu": "chay", "cong": 0 }
+      ],
+      "nhan": [ { "o": [0.50, 0.74], "chu": "VỌT XÀ!", "co": 90, "mau": "#FFE600" } ]
+    },
+    {
+      "ten": "5c_penalty",
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.38, 0.90] },
+        { "doi": "LIV", "o": [0.58, 0.88] },
+        { "doi": "ARS", "o": [0.42, 0.92] },
+        { "doi": "ARS", "o": [0.62, 0.90] },
+        { "doi": "ARS", "o": [0.50, 0.95] }
+      ],
+      "nhan": [
+        { "o": [0.40, 0.855], "chu": "?", "co": 70, "mau": "#FFE600" },
+        { "o": [0.60, 0.835], "chu": "?", "co": 70, "mau": "#FFE600" },
+        { "o": [0.50, 0.74], "chu": "PENALTY?", "co": 90, "mau": "#FFE600" }
+      ]
+    },
+    {
+      "ten": "6_bai_hoc",
+      "vung": [ { "tu": [0.19, 0.0], "den": [0.81, 0.159], "mau": "#FFD600" } ],
+      "cau_thu": [
+        { "doi": "LIV", "o": [0.50, 0.03], "mau": "#FFE600" },
+        { "doi": "LIV", "o": [0.27, 0.09] },
+        { "doi": "LIV", "o": [0.70, 0.09] },
+        { "doi": "ARS", "o": [0.30, 0.30] },
+        { "doi": "ARS", "o": [0.55, 0.32] },
+        { "doi": "ARS", "o": [0.80, 0.30] }
+      ],
+      "mui_ten": [
+        { "tu": [0.30, 0.27], "den": [0.29, 0.13], "kieu": "chay", "mau": "#FF5A5A" },
+        { "tu": [0.55, 0.29], "den": [0.52, 0.11], "kieu": "chay", "mau": "#FF5A5A" },
+        { "tu": [0.80, 0.27], "den": [0.72, 0.13], "kieu": "chay", "mau": "#FF5A5A" }
+      ],
+      "nhan": [ { "o": [0.50, 0.42], "chu": "PRESSING", "co": 80, "mau": "#FF5A5A" } ]
+    },
+    {
+      "ten": "7_bxh",
+      "_nguon": "Sky Sports + ABC News: Arsenal 24 điểm, hơn Man City 3, hơn Liverpool (thứ 5) 9",
+      "bang": {
+        "o": [0.50, 0.25],
+        "tieu_de": "BXH SAU VÒNG 9",
+        "dong": [
+          ["1", "ARSENAL", "24", "noi_bat"],
+          ["2", "MAN CITY", "21"],
+          ["…", "", ""],
+          ["5", "LIVERPOOL", "15"]
+        ]
+      }
+    }
+  ]
+}
